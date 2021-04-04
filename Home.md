@@ -7,4 +7,5 @@ Welcome to my tech articles!
 1. [Deletion of files and folders recursively](https://github.com/nagypet/articles/wiki/Deletion-of-files-and-folders-recursively)
 1. [Memory leak in Java](https://github.com/nagypet/articles/wiki/Memory-leak-in-Java)
 1. [Problems with Json](https://github.com/nagypet/articles/wiki/Problems-with-Json)
+1. [Should we use checked exceptions or not?](https://github.com/nagypet/articles/wiki/Should-we-use-checked-exceptions-or-not%3F)
 

@@ -119,7 +119,7 @@ We all know structures like:
 
 `getBillingInfo().getContract().getSignee().getPersonalNumber();`
 
-Though it contradicts the Low of Demeter, sometimes we cannot avoid. My rule is as follows: if there are maximal 3 methods in the chain, than use if to check for null. 
+Though it contradicts the Low of Demeter, sometimes we cannot avoid. My rule is as follows: if there are maximal 3 methods in the chain, than use `if` to check for `null`. 
 
 ```Java
 if (getBillingInfo() != null && getBillingInfo().getContract() != null)

@@ -82,4 +82,4 @@ void toJsonRoundtrip() throws IOException
 2021-04-04 10:23:17.422 DEBUG --- [main           ] JsonSerializableTest            85 : decoded:  JsonSerializableTest.Example(name=Nagy, age=55, date=Fri May 01 10:00:00 CEST 2020, localDate=2020-05-11, localDateTime=2020-05-11T10:10:10) 
 ```
 
-https://github.com/nagypet/spvitamin/tree/master/spvitamin-spring-general/src/main/java/hu/perit/spvitamin/spring/json[Sources in GitHub]
+[Sources in GitHub](https://github.com/nagypet/spvitamin/tree/master/spvitamin-spring-general/src/main/java/hu/perit/spvitamin/spring/json)

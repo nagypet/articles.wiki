@@ -2,7 +2,7 @@ Why? Well, serialization works, but it has some drawbacks. The reader must use t
 
 So we make a Json conversion instead, because Json is flexible enough. We can instruct the ObjectMapper not to stop at an unknown property, so we can easily deserialize an object written with a newer version of the same class.
 
-```
+```Java
 private static ObjectMapper createMapper(MapperType type)
 {
 	ObjectMapper mapper = MapperType.JSON.equals(type) ? new ObjectMapper() : new ObjectMapper(new YAMLFactory());
@@ -25,7 +25,7 @@ private static ObjectMapper createMapper(MapperType type)
 I have developed a good Json converter, which can be used like this:
 
 
-```
+```Java
 @AllArgsConstructor
 @ToString
 @EqualsAndHashCode

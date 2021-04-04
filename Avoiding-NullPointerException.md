@@ -10,12 +10,12 @@ Here are some simple rules that if we follow, we will have much less trouble wit
 ```java
 Optional<BillingInfo> getBillingInfo(Long id)
 {
-	if (...)
-	{
-		return Optional.ofNullable(...);
-	}
+    if (...)
+    {
+        return Optional.ofNullable(...);
+    }
 
-	return Optional.empty();
+    return Optional.empty();
 }
 ```
 
@@ -23,22 +23,22 @@ Optional<BillingInfo> getBillingInfo(Long id)
 ```java
 List<BillingInfo> getBillingInfos()
 {
-	List<BillingInfo> retval = new ArrayList();
-	...
-	return retval;
+    List<BillingInfo> retval = new ArrayList();
+    ...
+    return retval;
 }
 
 OR 
 
 List<BillingInfo> getBillingInfos()
 {
-	if (...)
-	{
-		...
-		return ...
-	}
+    if (...)
+    {
+        ...
+        return ...
+    }
 
-	return Collections.emptyList();
+    return Collections.emptyList();
 }
 ```
 
@@ -48,17 +48,17 @@ Consider the following code:
 ```Java
 Long getId()
 {
-	...
+    ...
 }
 
 String getFormattedId(long id)
 {
-	return String.valueOf(id);
+    return String.valueOf(id);
 }
 
 void doSomething()
 {
-	String formattedId = getFormattedId(getId());
+    String formattedId = getFormattedId(getId());
 }
 ```
 Whenever the method `getId()` returns null, the call of `getFormattedId()` will throw an NPE.
@@ -68,12 +68,12 @@ The fool proof solution is as follows:
 ```Java
 String getFormattedId(Long id)
 {
-	if (id == null)
-	{
-		return "";
-	}
+    if (id == null)
+    {
+        return "";
+    }
 
-	return String.valueOf(id);
+    return String.valueOf(id);
 }
 ```
 
@@ -96,10 +96,10 @@ import org.apache.commons.lang3.StringUtils;
 
 void printMe(String text)
 {
-	if (StringUtils.isNotBlank(text))
-	{
-		...
-	}
+    if (StringUtils.isNotBlank(text))
+    {
+        ...
+    }
 }
 ```
 It is easier than checking for null, like this:
@@ -107,10 +107,10 @@ It is easier than checking for null, like this:
 ```Java
 void printMe(String text)
 {
-	if (text != null && !text.isBlank())
-	{
-		...
-	}
+    if (text != null && !text.isBlank())
+    {
+        ...
+    }
 }
 ```
 
@@ -124,7 +124,7 @@ Though it contradicts the Low of Demeter, sometimes we cannot avoid. My rule is 
 ```Java
 if (getBillingInfo() != null && getBillingInfo().getContract() != null)
 {
-	Person = getBillingInfo().getContract().getSignee();  
+    Person = getBillingInfo().getContract().getSignee();  
 }
 ```
 Otherwise use Optional.ofNullable().

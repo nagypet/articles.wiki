@@ -16,7 +16,7 @@ But the biggest problem is that in an AOP-like environment where we use proxies 
 
 Here I had to implement a retry mechanism within an existing API. Some of the API functions threw a checked exception. I solved the retry by implementing a new method: `invokeUnityAPIFunctionWithRetry()`, in which I solved the repeated call of functions. Then from the original API methods such as e.g. `readDocument()`, `updateDocument()`, `deleteDocument()`, `queryDocument()`. I called this new method so I could avoid code duplication.
 
-```
+```java
 public interface Invoker {
 
     default Object invoke(Object target, String name, Object... args) throws InvocationTargetException {
@@ -49,7 +49,7 @@ public interface Invoker {
 
 The above interface can be used to dynamically invoke a method of a class by its name. 
 
-```
+```java
 public class OnBaseAPIWithRetry extends implements OnBaseAPIREST, Invoker
 {
     @Override

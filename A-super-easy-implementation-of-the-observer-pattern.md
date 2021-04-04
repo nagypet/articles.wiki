@@ -131,3 +131,5 @@ class EventObserverExploration extends EventObserverBase
 ```
 
 Please keep in mind, that the returned `Subscription` have to be closed, otherwise [memory leak](https://github.com/nagypet/articles/wiki/Memory-leak-in-Java) may occur.
+
+[Sources on GitHub](https://github.com/nagypet/spvitamin/tree/master/spvitamin-core/src/main/java/hu/perit/spvitamin/core/event)

@@ -5,20 +5,20 @@ So we make a Json conversion instead, because Json is flexible enough. We can in
 ```Java
 private static ObjectMapper createMapper(MapperType type)
 {
-	ObjectMapper mapper = MapperType.JSON.equals(type) ? new ObjectMapper() : new ObjectMapper(new YAMLFactory());
-	mapper.configure(SerializationFeature.FAIL_ON_EMPTY_BEANS, false);
-	mapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
-	// We encode timestamps with millisecond precision
-	mapper.setDateFormat(new SimpleDateFormat(Constants.DEFAULT_JACKSON_TIMESTAMPFORMAT));
-	SimpleModule module = new SimpleModule();
-	module.addSerializer(new CustomLocalDateSerializer());
-	module.addSerializer(new CustomLocalDateTimeSerializer());
-	module.addDeserializer(Date.class, new CustomDateDeserializer());
-	module.addDeserializer(LocalDate.class, new CustomLocalDateDeserializer());
-	module.addDeserializer(LocalDateTime.class, new CustomLocalDateTimeDeserializer());
-	mapper.registerModule(module);
+    ObjectMapper mapper = MapperType.JSON.equals(type) ? new ObjectMapper() : new ObjectMapper(new YAMLFactory());
+    mapper.configure(SerializationFeature.FAIL_ON_EMPTY_BEANS, false);
+    mapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
+    // We encode timestamps with millisecond precision
+    mapper.setDateFormat(new SimpleDateFormat(Constants.DEFAULT_JACKSON_TIMESTAMPFORMAT));
+    SimpleModule module = new SimpleModule();
+    module.addSerializer(new CustomLocalDateSerializer());
+    module.addSerializer(new CustomLocalDateTimeSerializer());
+    module.addDeserializer(Date.class, new CustomDateDeserializer());
+    module.addDeserializer(LocalDate.class, new CustomLocalDateDeserializer());
+    module.addDeserializer(LocalDateTime.class, new CustomLocalDateTimeDeserializer());
+    mapper.registerModule(module);
 
-	return mapper;
+    return mapper;
 }
 ```
 
@@ -32,45 +32,45 @@ I have developed a good Json converter, which can be used like this:
 @Getter
 static class Example implements JsonSerializable
 {
-	private final String name;
-	private final int age;
-	private final Date date;
-	private final LocalDate localDate;
-	private final LocalDateTime localDateTime;
+    private final String name;
+    private final int age;
+    private final Date date;
+    private final LocalDate localDate;
+    private final LocalDateTime localDateTime;
 
-	public Example()
-	{
-		this.name = null;
-		age = 0;
-		date = null;
-		localDate = null;
-		localDateTime = null;
-	}
+    public Example()
+    {
+        this.name = null;
+        age = 0;
+        date = null;
+        localDate = null;
+        localDateTime = null;
+    }
 
-	@Override
-	public void finalizeJsonDeserialization()
-	{
-		log.debug("finalizeJsonDeserialization() called!");
-	}
+    @Override
+    public void finalizeJsonDeserialization()
+    {
+        log.debug("finalizeJsonDeserialization() called!");
+    }
 }
 
 @Test
 void toJsonRoundtrip() throws IOException
 {
-	Calendar cal = Calendar.getInstance();
-	cal.set(2020, 4, 1, 10, 0, 0);
-	cal.set(Calendar.MILLISECOND, 100);
-	Example originalObject = new Example("Nagy", 55,
-			cal.getTime(),
-			LocalDate.of(2020,5,11),
-			LocalDateTime.of(2020,5,11, 10, 10, 10));
+    Calendar cal = Calendar.getInstance();
+    cal.set(2020, 4, 1, 10, 0, 0);
+    cal.set(Calendar.MILLISECOND, 100);
+    Example originalObject = new Example("Nagy", 55,
+            cal.getTime(),
+            LocalDate.of(2020,5,11),
+            LocalDateTime.of(2020,5,11, 10, 10, 10));
 
-	String jsonString = originalObject.toJson();
-	log.debug(jsonString);
-	Example decodedObject = JsonSerializable.fromJson(jsonString, Example.class);
-	log.debug("original: " + originalObject.toString());
-	log.debug("decoded:  " + decodedObject.toString());
-	Assertions.assertEquals(originalObject, decodedObject);
+    String jsonString = originalObject.toJson();
+    log.debug(jsonString);
+    Example decodedObject = JsonSerializable.fromJson(jsonString, Example.class);
+    log.debug("original: " + originalObject.toString());
+    log.debug("decoded:  " + decodedObject.toString());
+    Assertions.assertEquals(originalObject, decodedObject);
 }
 ```
  

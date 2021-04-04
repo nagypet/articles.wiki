@@ -14,7 +14,7 @@ So these can be used, but as soon as we notice that during the development we ke
 
 But the biggest problem is that in an AOP-like environment where we use proxies and invoke specific methods with `invoke()`, each checked exception will have to be converted one by one, while handling of `RuntimeExceptions` can be made simultaneously. The dynamic `invoke()` throws an InvocationTargetException into which all exceptions are wrapped. Consider the following example.
 
-Here I had to implement a retry mechanism within an existing API. Some of the API functions threw a checked exception. I solved the retry by implementing a new method: `invokeUnityAPIFunctionWithRetry()`, in which I solved the repeated call of functions. Then from the original API methods such as e.g. `readDocument()`, `updateDocument()`, `deleteDocument()`, `queryDocument()`. I called this new method so I could avoid code duplication.
+Here I had to implement a retry mechanism within an existing API. Some of the API functions threw a checked exception. I solved the retry by implementing a new method: `invokeUnityAPIFunctionWithRetry()`, in which I solved the repeated call of functions. Then from the original API methods such as e.g. `readDocument()`, `updateDocument()`, `deleteDocument()`, `queryDocument()` I called this new method so I could avoid code duplication.
 
 ```java
 public interface Invoker {

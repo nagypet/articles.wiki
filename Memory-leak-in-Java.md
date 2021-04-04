@@ -10,4 +10,4 @@ Not closing file streams may cause memory leaks as well. Always use the try-with
 In the case of possible cache implementations, care must be taken to delete references to objects that are no longer needed.
 
 ## Observer pattern
-In the event of a possible Observer pattern, care must be taken to ensure that the terminating objects deregister itself, otherwise they will also result in a memory leak.
+In the event of a possible Observer pattern, care must be taken to ensure that the terminating objects unregister itself, otherwise they will also result in a memory leak.

@@ -10,12 +10,12 @@ Here are some simple rules that if we follow, we will have much less trouble wit
 ```java
 Optional<BillingInfo> getBillingInfo(Long id)
 {
-  if (...)
-  {
-    return Optional.ofNullable(...);
-  }
-  
-  return Optional.empty();
+	if (...)
+	{
+		return Optional.ofNullable(...);
+	}
+
+	return Optional.empty();
 }
 ```
 
@@ -23,55 +23,57 @@ Optional<BillingInfo> getBillingInfo(Long id)
 ```java
 List<BillingInfo> getBillingInfos()
 {
-  List<BillingInfo> retval = new ArrayList();
-  ...
-  return retval;
+	List<BillingInfo> retval = new ArrayList();
+	...
+	return retval;
 }
 
 OR 
 
 List<BillingInfo> getBillingInfos()
 {
-  if (...)
-  {
-    ...
-    return ...
-  }
-  
-  return Collections.emptyList();
+	if (...)
+	{
+		...
+		return ...
+	}
+
+	return Collections.emptyList();
 }
 ```
 
 ### 4.) Prefer using wrapper classes as input parameters over primitive types
 Consider the following code:
-```
+
+```Java
 Long getId()
 {
-  ...
+	...
 }
 
 String getFormattedId(long id)
 {
-  return String.valueOf(id);
+	return String.valueOf(id);
 }
 
 void doSomething()
 {
-  String formattedId = getFormattedId(getId());
+	String formattedId = getFormattedId(getId());
 }
 ```
 Whenever the method `getId()` returns null, the call of `getFormattedId()` will throw an NPE.
 
 The fool proof solution is as follows:
-```
+
+```Java
 String getFormattedId(Long id)
 {
-  if (id == null)
-  {
-    return "";
-  }
-  
-  return String.valueOf(id);
+	if (id == null)
+	{
+		return "";
+	}
+
+	return String.valueOf(id);
 }
 ```
 
@@ -79,7 +81,7 @@ String getFormattedId(Long id)
 Because primitive types may not be null, chances are higher, that we will not run into an NPE.
 
 ### 6.) Pre-instantiate sub-structures
-```
+```Java
 private final List<String> labels = new ArrayList<>();
 private final BillingInfo billingInfo = new BillingInfo();
 ```
@@ -89,26 +91,26 @@ Because they will be initialized for sure.
 
 ### 8.) Use StringUtils to check if a String is empty or for comparison
 
-```
+```Java
 import org.apache.commons.lang3.StringUtils;
 
 void printMe(String text)
 {
-  if (StringUtils.isNotBlank(text))
-  {
-    ...
-  }
+	if (StringUtils.isNotBlank(text))
+	{
+		...
+	}
 }
 ```
 It is easier than checking for null, like this:
 
-```
+```Java
 void printMe(String text)
 {
-  if (text != null && !text.isBlank())
-  {
-    ...
-  }
+	if (text != null && !text.isBlank())
+	{
+		...
+	}
 }
 ```
 
@@ -119,15 +121,15 @@ We all know structures like:
 
 Though it contradicts the Low of Demeter, sometimes we cannot avoid. My rule is as follows: if there are maximal 3 methods in the chain, than use if to check for null. 
 
-```
+```Java
 if (getBillingInfo() != null && getBillingInfo().getContract() != null)
 {
-  Person = getBillingInfo().getContract().getSignee();  
+	Person = getBillingInfo().getContract().getSignee();  
 }
 ```
 Otherwise use Optional.ofNullable().
 
-```
+```Java
 Long personalNumber = Optional.ofNullable(getBillingInfo())
                         .map(billingInfo -> billingInfo.getContract())
                         .map(contract -> contract.getSignee())

@@ -130,4 +130,4 @@ class EventObserverExploration extends EventObserverBase
 }
 ```
 
-Please keep in mind, that the returned Subscription have to be closed, otherwise [memory leak](https://github.com/nagypet/articles/wiki/Memory-leak-in-Java) may occur.
+Please keep in mind, that the returned `Subscription` have to be closed, otherwise [memory leak](https://github.com/nagypet/articles/wiki/Memory-leak-in-Java) may occur.

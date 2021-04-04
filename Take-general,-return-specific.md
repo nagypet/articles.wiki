@@ -3,7 +3,7 @@ When taking a collection as input parameter, try using Collection<?>. Of course 
 ```
 void addBillingInfos(Collection<BillingInfo> billingInfos)
 {
-  ...
+    ...
 }
 ```
 
@@ -12,6 +12,6 @@ The type of the returned value should be as specific as it can be: a Set, a List
 ```
 Set<BillingInfo> getFilteredBillingInfos()
 {
-  ...
+    ...
 }
 ```

@@ -46,7 +46,7 @@ public interface Invoker {
     }
 }
 ```
-
+[Source](https://github.com/nagypet/spvitamin/tree/master/spvitamin-core/src/main/java/hu/perit/spvitamin/core/invoker)
 The above interface can be used to dynamically invoke a method of a class by its name. 
 
 ```java

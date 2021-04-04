@@ -8,7 +8,7 @@ My task was the implementation of a file up- and download service. This had to d
 
 The solution was simple with `Files.walk()`. This goes through the whole file tree and returns files and directories as a stream. Just perfect!
 
-```
+```java
 public void cleanupOldFilesAndFolders()
 {
     try (Took took = new Took(false))

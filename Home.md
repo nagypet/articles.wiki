@@ -4,4 +4,5 @@ Welcome to my tech articles!
 1. [Take general, return specific](https://github.com/nagypet/articles/wiki/Take-general,-return-specific)
 1. [Choosing a functional interface](https://github.com/nagypet/articles/wiki/Choosing-a-functional-interface)
 1. [Prefer Json over serialization](https://github.com/nagypet/articles/wiki/Prefer-Json-over-serialization)
+1. [Deletion of files and folders recursively](https://github.com/nagypet/articles/wiki/Deletion-of-files-and-folders-recursively)
 

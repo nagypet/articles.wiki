@@ -13,3 +13,14 @@ In the case of possible cache implementations, care must be taken to delete refe
 
 ## Observer pattern
 In case of an Observer pattern, care must be taken to ensure that the terminating objects unregister itself, otherwise they will also result in a memory leak.
+
+## Using ThreadLocal in an inappropriate way
+TBD
+
+## Inner Classes That Reference Outer Classes
+This happens in the case of non-static inner classes. For initialization, these inner classes always require an instance of the enclosing class.
+
+Every non-static Inner Class has, by default, an implicit reference to its containing class. If we use this inner class' object in our application, then even after our containing class' object goes out of scope, it will not be garbage collected.
+
+* If the inner class doesn't need access to the containing class members, consider turning it into a static class
+* Non-static inner classes should be private

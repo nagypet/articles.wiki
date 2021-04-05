@@ -17,7 +17,7 @@ In case of an Observer pattern, care must be taken to ensure that the terminatin
 ## Using ThreadLocal in an inappropriate way
 TBD
 
-## Inner Classes That Reference Outer Classes
+## Inner classes that reference outer classes
 This happens in the case of non-static inner classes. For initialization, these inner classes always require an instance of the enclosing class.
 
 Every non-static Inner Class has, by default, an implicit reference to its containing class. If we use this inner class' object in our application, then even after our containing class' object goes out of scope, it will not be garbage collected.

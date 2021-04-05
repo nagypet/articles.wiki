@@ -12,7 +12,7 @@ Not closing file streams may cause memory leaks as well. Always use the try-with
 In the case of possible cache implementations, care must be taken to delete references to objects that are no longer needed.
 
 ## Observer pattern
-In case of an Observer pattern, care must be taken to ensure that the terminating objects unregister itself, otherwise they will also result in a memory leak.
+In case of an Observer pattern, care must be taken to ensure that the terminating objects unregister itself, otherwise they will also result in a memory leak. See also [The lapsed listener problem](https://en.wikipedia.org/wiki/Lapsed_listener_problem) on Wikipedia.
 
 ## Using ThreadLocal in an inappropriate way
 TBD

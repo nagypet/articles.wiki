@@ -20,7 +20,7 @@ TBD
 ## Inner classes that reference outer classes
 This happens in the case of non-static inner classes. For initialization, these inner classes always require an instance of the enclosing class.
 
-Every non-static Inner Class has, by default, an implicit reference to its containing class. If we use this inner class' object in our application, then even after our containing class' object goes out of scope, it will not be garbage collected.
+Every non-static inner class has, by default, an implicit reference to its containing class. If we use this inner class' object in our application, then even after our containing class' object goes out of scope, it will not be garbage collected.
 
 * If the inner class doesn't need access to the containing class members, consider turning it into a static class
 * Non-static inner classes should be private

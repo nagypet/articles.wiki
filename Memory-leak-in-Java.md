@@ -1,4 +1,6 @@
-The Java garbage collector works the other way round, as you might think, meaning it is not looking for garbage, but looking for valuable objects. The garbage collector first marks the objects that cannot be deleted and then deletes all the others in a second step. Objects that are accessible through references stored in the stack should not be deleted. So what are the typical sources of a memory leak?
+The Java garbage collector works the other way round, as you might think, meaning it is not looking for garbage, but looking for valuable objects. The garbage collector first marks the objects that cannot be deleted and then deletes all the others in a second step. Objects that are accessible through references stored in the stack should not be deleted.
+
+So what are the typical sources of a memory leak?
 
 ## Not removing obsolete object references
 Objects referenced by static member variables are never released. It is dangerous to store references in an array (e.g., Object []) and handle the size of the array ourselves, so care must be taken to reset references that are no longer used.

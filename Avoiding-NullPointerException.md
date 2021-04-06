@@ -89,7 +89,7 @@ private final BillingInfo billingInfo = new BillingInfo();
 ### 7.) Prefer final properties
 Because they will be initialized for sure.
 
-### 8.) Use StringUtils to check if a String is empty or for comparison
+### 8.) Use StringUtils to check if a String is empty
 
 ```Java
 import org.apache.commons.lang3.StringUtils;
@@ -113,6 +113,8 @@ void printMe(String text)
     }
 }
 ```
+
+There are other useful things in StringUtils as well, check it out!
 
 ### 9.) Chain of calls
 We all know structures like:

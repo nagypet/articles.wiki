@@ -23,7 +23,7 @@ Optional<BillingInfo> getBillingInfo(Long id)
 ```java
 List<BillingInfo> getBillingInfos()
 {
-    List<BillingInfo> retval = new ArrayList();
+    List<BillingInfo> retval = new ArrayList<>();
     ...
     return retval;
 }

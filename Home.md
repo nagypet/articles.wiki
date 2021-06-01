@@ -10,6 +10,7 @@ Welcome to my tech articles!
 1. [Should we use checked exceptions or not?](https://github.com/nagypet/articles/wiki/Should-we-use-checked-exceptions-or-not)
 1. [Processing batches with the ExecutorService](https://github.com/nagypet/articles/wiki/Processing-batches-with-the-ExecutorService)
 1. [A super easy implementation of the observer pattern](https://github.com/nagypet/articles/wiki/A-super-easy-implementation-of-the-observer-pattern)
+1. [How to publish a Java library to a maven repo](https://github.com/nagypet/articles/wiki/How-to-publish-a-Java-library-to-a-maven-repo)
 
 # Algorhytms
 1. [Deletion of files and folders recursively](https://github.com/nagypet/articles/wiki/Deletion-of-files-and-folders-recursively)

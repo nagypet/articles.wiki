@@ -1,0 +1,2 @@
+There is a great article on [__How to Publish Your Artifacts to Maven Central__](https://dzone.com/articles/publish-your-artifacts-to-maven-central). The problem with that, it is too complicated to publish your first repo. You don’t want to deal with PGP and Javadoc when you don’t even know what files you need for the repo? But the good news is, it's pretty simple. You can publish your library without any hassle if you have access to a webserver, where you can put some files on. I will show how.
+

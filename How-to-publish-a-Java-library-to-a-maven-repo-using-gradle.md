@@ -258,7 +258,36 @@ Just create an xml file with the name spvitamin-dependencies-1.1.0-RELEASE.pom.
 </project>
 ```
 
-Place this into the folder `hu\perit\spvitamin\spvitamin-dependencies\1.1.0-RELEASE\`. Now copy this one to your web server too. After it, you can modify your build gradle like this:
+Place this into the folder `hu\perit\spvitamin\spvitamin-dependencies\1.1.0-RELEASE\`. 
+
+```
+c:\Users\NagyPeter\.m2\repository\hu\perit\spvitamin>dir
+ Volume in drive C has no label.
+ Volume Serial Number is BEA2-3C2D
+
+ Directory of c:\Users\NagyPeter\.m2\repository\hu\perit\spvitamin
+
+2021.05.31  15:49    <DIR>          .
+2021.05.31  15:49    <DIR>          ..
+2021.05.31  15:05    <DIR>          spvitamin-core
+2021.05.31  15:49    <DIR>          spvitamin-dependencies <== HERE!
+2021.05.31  15:05    <DIR>          spvitamin-spring-admin
+2021.05.31  15:05    <DIR>          spvitamin-spring-cloud-client
+2021.05.31  15:05    <DIR>          spvitamin-spring-cloud-eureka
+2021.05.31  15:05    <DIR>          spvitamin-spring-cloud-feign
+2021.05.31  15:05    <DIR>          spvitamin-spring-cloud-ribbon
+2021.05.31  15:05    <DIR>          spvitamin-spring-cloud-zuul
+2021.05.31  15:05    <DIR>          spvitamin-spring-data
+2021.05.31  15:05    <DIR>          spvitamin-spring-general
+2021.05.31  15:05    <DIR>          spvitamin-spring-logging
+2021.05.31  15:05    <DIR>          spvitamin-spring-security
+2021.05.31  15:05    <DIR>          spvitamin-spring-security-authservice
+2021.05.31  15:05    <DIR>          spvitamin-spring-security-keycloak
+2021.05.31  15:05    <DIR>          spvitamin-spring-security-ldap
+2021.05.31  15:05    <DIR>          spvitamin-spring-server
+```
+
+Now copy this one to your web server too. After it, you can modify your build gradle like this:
 
 ```
 ext {

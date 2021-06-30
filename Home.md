@@ -11,6 +11,7 @@ Welcome to my tech articles!
 1. [Processing batches with the ExecutorService](https://github.com/nagypet/articles/wiki/Processing-batches-with-the-ExecutorService)
 1. [A super easy implementation of the observer pattern](https://github.com/nagypet/articles/wiki/A-super-easy-implementation-of-the-observer-pattern)
 1. [How to publish a Java library to a maven repo using gradle](https://github.com/nagypet/articles/wiki/How-to-publish-a-Java-library-to-a-maven-repo-using-gradle)
+1. [Java enum with some auxiliary data](https://github.com/nagypet/articles/wiki/Java-enum-with-some-auxiliary-data)
 
 # Algorhytms
 1. [Deletion of files and folders recursively](https://github.com/nagypet/articles/wiki/Deletion-of-files-and-folders-recursively)

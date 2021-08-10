@@ -14,7 +14,7 @@ public enum Action {
         if (mappings == null) {
             synchronized (Action.class) {
                 if (mappings == null) {
-                    mappings = new HashMap();
+                    mappings = new HashMap<>();
                 }
             }
         }
@@ -36,3 +36,5 @@ public enum Action {
     }
 }
 ```
+
+However some people say, that the double checked locking pattern is not appropriate any more, but I like it. ;-)

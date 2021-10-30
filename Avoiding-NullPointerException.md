@@ -139,3 +139,11 @@ Long personalNumber = Optional.ofNullable(getBillingInfo())
                         .orElse(null);
 ```
 If any of the calls return null, the final result be null. 
+
+### 10.) Ternary condition operator
+The following code throws a NPE!
+```
+long val1 = 11;
+Long val2 = null;
+Long tag = false ? val1 : val2;
+```

@@ -12,7 +12,7 @@ Welcome to my tech articles!
 1. [A super easy implementation of the observer pattern](https://github.com/nagypet/articles/wiki/A-super-easy-implementation-of-the-observer-pattern)
 1. [How to publish a Java library to a maven repo using gradle](https://github.com/nagypet/articles/wiki/How-to-publish-a-Java-library-to-a-maven-repo-using-gradle)
 1. [Java enum with some auxiliary data](https://github.com/nagypet/articles/wiki/Java-enum-with-some-auxiliary-data)
-1. [How to use your docker containers and images with another Windows user?](https://github.com/nagypet/articles/wiki/How-to-use-your-docker-containers-and-images-with-another-Windows-user)
+1. [How to use your docker containers and images with another Windows user](https://github.com/nagypet/articles/wiki/How-to-use-your-docker-containers-and-images-with-another-Windows-user)
 
 # Algorhytms
 1. [Deletion of files and folders recursively](https://github.com/nagypet/articles/wiki/Deletion-of-files-and-folders-recursively)

@@ -10,13 +10,9 @@ public enum Action {
     private final String text;
     private static HashMap<String, Action> mappings;
 
-    private static HashMap<String, Action> getMappings() {
+    private static synchronized HashMap<String, Action> getMappings() {
         if (mappings == null) {
-            synchronized (Action.class) {
-                if (mappings == null) {
-                    mappings = new HashMap<>();
-                }
-            }
+            mappings = new HashMap<>();
         }
 
         return mappings;

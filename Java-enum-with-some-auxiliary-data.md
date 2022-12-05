@@ -28,9 +28,8 @@ public enum Action {
             return getMappings().get(text);
         }
 
-        throw new RuntimeException(String.format("Invalid value for enum Action '%s'!", text));
+        throw new IllegalStateException(String.format("Invalid value for enum Action '%s'!", text));
     }
 }
 ```
 
-However some people say, that the double checked locking pattern is not appropriate any more, but I like it. ;-)

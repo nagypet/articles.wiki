@@ -8,9 +8,9 @@ public enum Action {
     ALL("all");
 
     private final String text;
-    private static HashMap<String, Action> mappings;
+    private static Map<String, Action> mappings;
 
-    private static synchronized HashMap<String, Action> getMappings() {
+    private static synchronized Map<String, Action> getMappings() {
         if (mappings == null) {
             mappings = new HashMap<>();
         }

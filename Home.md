@@ -14,6 +14,6 @@ Welcome to my tech articles!
 1. [Java enum with some auxiliary data](https://github.com/nagypet/articles/wiki/Java-enum-with-some-auxiliary-data)
 1. [How to use your docker containers and images with another Windows user](https://github.com/nagypet/articles/wiki/How-to-use-your-docker-containers-and-images-with-another-Windows-user)
 
-# Algorhytms
+# Algorithms
 1. [Deletion of files and folders recursively](https://github.com/nagypet/articles/wiki/Deletion-of-files-and-folders-recursively)
 1. [Converting from camel case to snake case](https://github.com/nagypet/articles/wiki/Converting-from-camel-case-to-snake-case)

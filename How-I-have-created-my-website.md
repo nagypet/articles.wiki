@@ -38,7 +38,7 @@ Me, and my friends making high quality software as professionals, since more tha
 - Languages: *German* - full professional fluency, *English* - professional working proficiency, *Hungarian* - mother tongue.
 ```
 
-For the bold formatting, I made a pipe that uses a regex to recognize the *text* pattern and substitutes it with `<strong>text</strong>`. I scan the file, process it line by line, and if a line starts with a '-', then I replace this with `<ul><li>line</li></ul>`. That's pretty much it. And the result looks like this:
+For the bold formatting, I made a pipe that uses a regex to recognize the `*text*` pattern and substitutes it with `<strong>text</strong>`. I scan the file, process it line by line, and if a line starts with a '-', then I replace this with `<ul><li>line</li></ul>`. That's pretty much it. And the result looks like this:
 
 ![](picture.png)
 

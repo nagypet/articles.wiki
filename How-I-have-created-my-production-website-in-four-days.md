@@ -1,5 +1,3 @@
-# How I have created my production website in four days
-
 I bought this domain ([https://perit.hu](https://perit.hu)) about 10 years ago, and there has been a lot here. Initially I did a small blog with the synology NAS wordpress engine, it worked for about 5 years, but then slowly I saw that the content was getting not-pc, so I shut it down. For years there was nothing, but I had long thought that as a software developer, it would be appropriate for me to create a website.
 
 I had an experiment a few months ago, when I loaded a Kubernetes cluster on a machine at home and started running a site on it as a test. But I found that it was hacked within about 1 hour, so I had to restore the machine from backup. So that didn't work.

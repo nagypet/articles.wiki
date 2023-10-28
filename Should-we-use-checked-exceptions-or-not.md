@@ -150,3 +150,26 @@ public class OnBaseAPIWithRetry extends implements OnBaseAPIREST, Invoker
 ```
 
 You can already see what the problem is. Since `OnBaseAPIDocumentNotFoundException` is a checked one, the general `invokeUnityAPIFunctionWithRetry()` method had to declare this exception, although not all original methods threw such an exception. Check the implementation of the `queryDocument()` method. It catches this kind of exception, because I had to comply with the given interface which did not declared a `OnBaseAPIDocumentNotFoundException` at the `queryDocument()` method.
+
+# A good example of checked exception
+As we have seen, the checked exception is generally to be avoided, but there are still cases where their use is justified.
+
+For example, consider the following code.
+```java
+public interface AddressService
+{
+    AddressEntity find(Long id);
+}
+```
+
+The problem with this solution is that the interface doesn't show what happens if the id you specify doesn't exist in the database? Does it return null or throw an exception? There is two solutions of this problem:
+
+```java
+public interface AddressService
+{
+    Optional<AddressEntity> find1(Long id);
+    AddressEntity find2(Long id) throws ResourceNotFoundException;
+}
+```
+The [ResourceNotFoundException](https://github.com/nagypet/spvitamin/blob/master/spvitamin-spring-general/src/main/java/hu/perit/spvitamin/spring/exception/ResourceNotFoundException.java) in the above example is a checked exception. So you have to write it out in the declaration, but that way everyone can see that our function will throw an exception if the record is not found.
+See the other commonly used exceptions in the [spvitamin-spring-general](https://github.com/nagypet/spvitamin/tree/master/spvitamin-spring-general/src/main/java/hu/perit/spvitamin/spring/exception) module.

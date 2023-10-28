@@ -2,33 +2,24 @@ Very often you need an enum that also contains some extra data like e.g. an inte
 
 ```java
 @Getter
-public enum Action {
+public enum Action
+{
     CONVERT("convert"),
     UPLOAD("upload"),
     ALL("all");
 
-    private final String text;
-    private static Map<String, Action> mappings;
+    private final String value;
 
-    private static synchronized Map<String, Action> getMappings() {
-        if (mappings == null) {
-            mappings = new HashMap<>();
-        }
 
-        return mappings;
+    Action(String value)
+    {
+        this.value = value;
     }
 
-    Action(String text) {
-        this.text = text;
-        getMappings().put(text, this);
-    }
 
-    public static Action fromText(String text) {
-        if (getMappings().containsKey(text)) {
-            return getMappings().get(text);
-        }
-
-        throw new IllegalStateException(String.format("Invalid value for enum Action '%s'!", text));
+    public static Optional<Action> fromValue(String value)
+    {
+        return Arrays.stream(Action.values()).filter(i -> i.value.equals(value)).findFirst();
     }
 }
 ```

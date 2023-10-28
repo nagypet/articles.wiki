@@ -10,49 +10,31 @@ If jobs need to be executed parallelly in multiple threads as fast as possible, 
 Create a class for your job to be executed and inherit from `BatchJob`.  This implements intern the `Callable` interface and calls the `execute()` method from within the thread context. Whenever the method `execute()` throws an exception the `isFatalException()` will be called to make a classification.
 
 ```Java
-public class WarmUpJob extends BatchJob
+@Slf4j
+@Getter
+public class MyJob extends BatchJob
 {
-    private String userName;
-    private String password;
-    private OnBaseAPIWithRetryHolder threadContextHolder;
-    private WarmUpResult result;
-
-    public WarmUpJob(String userName, String password, OnBaseAPIWithRetryHolder threadContextHolder, WarmUpResult result)
-    {
-        this.userName = userName;
-        this.password = password;
-        this.threadContextHolder = threadContextHolder;
-        this.result = result;
-    }
+    private final Random random = new Random();
+    private boolean success = false;
 
     @Override
-    public boolean isFatalException(Throwable throwable)
+    protected Boolean execute() throws Exception
     {
-        return false;
-    }
-
-
-    @Override
-    protected Boolean execute()
-    {
-        OBConnectionParams connectionParams = new OBConnectionParamsBuilder().userName(this.userName).password(this.password).build();
-
-        try (Took took = new Took(false))
+        log.debug("processing job");
+        TimeUnit.MILLISECONDS.sleep(100);
+        if (random.nextInt(100) < 10)
         {
-            MySpecificContextKey contextKey = new MySpecificContextKey(connectionParams);
-            OnBaseAPIWithRetry apiWithRetry = this.threadContextHolder.getContext(contextKey);
-            if (!apiWithRetry.isAlive())
-            {
-                throw new OnBaseAPIException(OnBaseAPIException.Type.NotConnected, contextKey.getAppServerProperties().getUrl());
-            }
-            result.append(String.format("[%-15s] isAlive() took [%4d] ms with app server [%d] on [%-80s]",
-                    StringUtils.right(contextKey.getThreadName(), 15),
-                    took.getDuration(),
-                    contextKey.getAppServerID() + 1,
-                    StringUtils.right(contextKey.getAppServerProperties().getUrl(), 80)));
+            throw new ProcessingException("not found!");
         }
+        this.success = true;
+        return null;
+    }
 
-        return false;
+
+    @Override
+    public boolean isFatalException(Throwable ex)
+    {
+        return !(ex instanceof ProcessingException);
     }
 }
 ```
@@ -60,40 +42,63 @@ public class WarmUpJob extends BatchJob
 Create a class for the processor and inherit from `BatchProcessor`.
 
 ```Java
-public class WarmUpProcessor extends BatchProcessor
+public class MyBatchProcessor extends BatchProcessor
 {
-    private static WarmUpProcessor instance = new WarmUpProcessor();
-
-    public static WarmUpProcessor getInstance()
+    public MyBatchProcessor()
     {
-        return instance;
+        super(10); <== Thread pool size
     }
 
-    private WarmUpProcessor()
+    public long processManyJobs()
     {
-        super(10); <== nr. of threads in the pool
-    }
-
-    public WarmUpResult processWarmUp(String userName, String password, OnBaseAPIWithRetryHolder threadContextHolder) throws ExecutionException, InterruptedException
-    {
-        List<BatchJob> jobList = new ArrayList<>();
-
-        WarmUpResult result = new WarmUpResult();
-        for (int i = 0; i < 100; i++)
+        List<MyJob> jobs = new ArrayList<>();
+        for (int i = 0; i < 1000; i++)
         {
-            jobList.add(new WarmUpJob(userName, password, threadContextHolder, result));
+            jobs.add(new MyJob());
         }
 
-        this.process(jobList);
-        return result;
+        try
+        {
+            super.process(jobs);
+            return jobs.stream().filter(MyJob::isSuccess).count();
+        }
+        catch (ExecutionException e)
+        {
+            throw new RuntimeException(e);
+        }
+        catch (InterruptedException e)
+        {
+            Thread.currentThread().interrupt();
+            throw new RuntimeException(e);
+        }
     }
 }
 ```
 
-To call the job 100 times synchronously:
+Test:
 
 ```Java
-WarmUpResult result = WarmUpProcessor.getInstance().processWarmUp(username, password, this.threadContextHolder);
+@Slf4j
+class MyBatchProcessorTest
+{
+    @Test
+    void test()
+    {
+        MyBatchProcessor myBatchProcessor = new MyBatchProcessor();
+        try (Took took = new Took())
+        {
+            long processed = myBatchProcessor.processManyJobs();
+            log.debug("{} jobs succeeded", processed);
+        }
+    }
+}
 ```
 
-[Sources on GitHub](https://github.com/nagypet/spvitamin/tree/master/spvitamin-core/src/main/java/hu/perit/spvitamin/core/batchprocessing)
+```
+07:37:19.930 [Test worker] DEBUG hu.perit.spvitamin.core.batchprocessing.BatchProcessor - Processing done.
+07:37:19.932 [Test worker] DEBUG samples.batchprocessor.MyBatchProcessorTest - 898 jobs succeeded
+07:37:19.934 [Test worker] DEBUG hu.perit.spvitamin.core.took.Took - s.MyBatchProcessorTest.test() took 11188 ms. Start time: 2023-10-28 07:37:08.746, end time: 2023-10-28 07:37:19.934
+```
+
+[Totorial](https://github.com/nagypet/spvitamin-tutorial/blob/master/src/main/java/samples/batchprocessor)
+[spvitamin](https://github.com/nagypet/spvitamin/tree/master/spvitamin-core/src/main/java/hu/perit/spvitamin/core/batchprocessing)

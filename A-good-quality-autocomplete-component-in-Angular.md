@@ -1,8 +1,8 @@
 <!-- TOC -->
 * [Introduction](#introduction)
 * [Frontend](#frontend)
-  * [demo-form1.component.html](#demo-form1componenthtml)
-  * [demo-form1.component.ts](#demo-form1componentts)
+  * [widget-demo-form.component.html](#widget-demo-formcomponenthtml)
+  * [widget-demo-form.component.ts](#widget-demo-formcomponentts)
   * [ngface-autocomplete.component.html](#ngface-autocompletecomponenthtml)
   * [ngface-autocomplete.component.ts](#ngface-autocompletecomponentts)
   * [autocomplete-value-set-provider.ts](#autocomplete-value-set-providerts)
@@ -32,7 +32,7 @@ In such cases we must interact with the backend in an appropriate manner. The ap
 
 # Frontend
 
-## demo-form1.component.html
+## widget-demo-form.component.html
 
 ```html
 <div class="row ngface-row">
@@ -42,16 +42,16 @@ In such cases we must interact with the backend in an appropriate manner. The ap
     ></ngface-autocomplete>
 </div>
 ```
-## demo-form1.component.ts
+## widget-demo-form.component.ts
 
 ```typescript
 onAutocompleteRequest($event: AutocompleteRequest): void
 {
-    this.demoFormTableService.getColumnFilterer('street', $event.searchText).subscribe(filterer =>
-    {
-        console.log(filterer);
-        $event.valueSetProvider.valueSet = filterer.valueSet;
-    });
+  this.demoFormTableService.getColumnFilterer('street', $event.searchText).subscribe(filterer =>
+  {
+    console.log(filterer);
+    $event.valueSetProvider.valueSet = filterer.valueSet;
+  });
 }
 ```
 

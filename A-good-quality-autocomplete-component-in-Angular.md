@@ -302,10 +302,10 @@ public class Autocomplete extends Input<Autocomplete.Data, String, Autocomplete>
 }
 ```
 
-## DemoComponentDTO.java
+## WidgetDemoComponentDTO.java
 
 ```java
-public class DemoComponentDTO extends ComponentDTO
+public class WidgetDemoComponentDTO extends ComponentDTO
 {
     ...
     public static final String AUTOCOMPLETE_ID = "autocomplete";
@@ -320,24 +320,24 @@ public class DemoComponentDTO extends ComponentDTO
 }
 ```
 
-## DemoComponentController.java
+## WidgetDemoComponentController.java
 
 ```java
 @Service
 @RequiredArgsConstructor
 @Slf4j
-public class DemoComponentController implements ComponentController<DemoComponentDTO, Long>
+public class WidgetDemoComponentController implements ComponentController<DemoComponentDTO, Long>
 {
     private final AddressService addressService;
 
 
     @Override
-    public DemoComponentDTO getForm(Long id)
+    public WidgetDemoComponentDTO getForm(Long id)
     {
         ...
         
         // The data
-        data = new DemoComponentDTO();
+        data = new WidgetDemoComponentDTO();
 
         ...
         data.setAutocompleteData(getAutocompleteDistrictsData(null));
@@ -366,28 +366,28 @@ public class DemoComponentController implements ComponentController<DemoComponen
 }
 ```
 
-## DemoComponentView.java
+## WidgetDemoComponentView.java
 
 ```java
 @RequiredArgsConstructor
-public class DemoComponentView implements ComponentView
+public class WidgetDemoComponentView implements ComponentView
 {
-    private final DemoComponentDTO data;
+    private final WidgetDemoComponentDTO data;
 
 
     @Override
     public Form getForm()
     {
-        return new Form("demo-form")
+        return new Form("widget-demo-form")
             ...
-            .addWidget(new Autocomplete(DemoComponentDTO.AUTOCOMPLETE_ID)
+            .addWidget(new Autocomplete(WidgetDemoComponentDTO.AUTOCOMPLETE_ID)
                 .label("Autocomplete")
                 .data(this.data.getAutocompleteData())
                 .placeholder("District")
                 .hint("Which district?")
                 .addValidator(new Required("District is mandatory!"))
             )
-            .addWidget(new Autocomplete(DemoComponentDTO.AUTOCOMPLETE_STREETS_ID)
+            .addWidget(new Autocomplete(WidgetDemoComponentDTO.AUTOCOMPLETE_STREETS_ID)
                 .label("Street")
                 .data(this.data.getAutocompleteStreetsData())
                 .placeholder("Street")

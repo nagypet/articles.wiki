@@ -8,9 +8,9 @@
   * [autocomplete-value-set-provider.ts](#autocomplete-value-set-providerts)
 * [Backend](#backend)
   * [Autocomplete.java](#autocompletejava)
-  * [DemoComponentDTO.java](#democomponentdtojava)
-  * [DemoComponentController.java](#democomponentcontrollerjava)
-  * [DemoComponentView.java](#democomponentviewjava)
+  * [WidgetDemoComponentDTO.java](#widgetdemocomponentdtojava)
+  * [WidgetDemoComponentController.java](#widgetdemocomponentcontrollerjava)
+  * [WidgetDemoComponentView.java](#widgetdemocomponentviewjava)
 <!-- TOC -->
 
 # Introduction

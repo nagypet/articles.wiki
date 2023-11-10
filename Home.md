@@ -15,6 +15,7 @@ Welcome to my tech articles!
 1. [How to use your docker containers and images with another Windows user](https://github.com/nagypet/articles/wiki/How-to-use-your-docker-containers-and-images-with-another-Windows-user)
 1. [How I have created my website in four days](https://github.com/nagypet/articles/wiki/How-I-have-created-my-production-website-in-four-days)
 1. [A good quality autocomplete component in Angular](https://github.com/nagypet/articles/wiki/A-good-quality-autocomplete-component-in-Angular)
+1. [An easy way to create high quality responsive web apps](https://github.com/nagypet/articles/wiki/An-easy-way-to-create-high-quality-responsive-web-apps)
 
 # Algorithms
 1. [Deletion of files and folders recursively](https://github.com/nagypet/articles/wiki/Deletion-of-files-and-folders-recursively)

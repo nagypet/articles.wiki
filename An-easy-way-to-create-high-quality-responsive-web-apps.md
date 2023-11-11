@@ -217,4 +217,4 @@ But it is also possible to say that the `ngface-form` on a phone shall have the 
 }
 ```
 
-That's pretty much it. Please see a working demo here: [http://ngface.perit.hu](http://ngface.perit.hu). The sources on [github](https://github.com/nagypet/ngface)
+That's pretty much it. Please see a working demo here: [https://ngface.perit.hu](https://ngface.perit.hu). The sources on [github](https://github.com/nagypet/ngface)

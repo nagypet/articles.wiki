@@ -1,9 +1,3 @@
-<!-- TOC -->
-    * [DeviceTypeService](#devicetypeservice)
-    * [ResponsiveClassDirective](#responsiveclassdirective)
-    * [CSS](#css)
-<!-- TOC -->
-
 A qood quality webb app must not only render items differently than the desktop version, but also the styling must be different, e.g. buttons are bigger, the header and footer looks different, everything has to be optimized to show the content on a tiny screen.  
 
 Lets see this example. Desktop view:

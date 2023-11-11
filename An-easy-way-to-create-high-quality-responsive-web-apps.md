@@ -1,6 +1,12 @@
-A qood quality webb app must not only render items differently, but also the styling is different, e.g. buttons are bigger, the header and footer looks different, simply to allow a qood user experience on a smaller device.  
+<!-- TOC -->
+    * [DeviceTypeService](#devicetypeservice)
+    * [ResponsiveClassDirective](#responsiveclassdirective)
+    * [CSS](#css)
+<!-- TOC -->
 
-Desktop view:
+A qood quality webb app must not only render items differently than the desktop version, but also the styling must be different, e.g. buttons are bigger, the header and footer looks different, everything has to be optimized to show the content on a tiny screen.  
+
+Lets see this example. Desktop view:
 ![](pictures/responsive/desktop.png)
 
 Mobile view on a cellphone:
@@ -8,37 +14,48 @@ Mobile view on a cellphone:
 
 To be honest, I do not like CSS breakpoints and the whole hassle with the media. Instead, I wanted a solution which is mainly based on typescript, and only the necessary part is written in CSS.
 
-For that, I first have to recognize device type and orientation. The CDK Layout from the Material package is somehow not for me. I wanted something way much easier, which is not overcomplicated, but does the job.
+For that, I first made a DeviceTypeService which delivers device type and orientation. The CDK Layout from the Material package is somehow not for me. I wanted something way much easier, which is not overcomplicated, but does the job.
 
 ### DeviceTypeService
 
 As device type, we need only to differentiate `Phone`, `Tablet` and `Desktop`, and there are the two orientations `Portrait` and `Landscape`.
 ```typescript
-export enum DeviceTypes
-{
-    Phone = 'Phone',
-    Tablet = 'Tablet',
-    Desktop = 'Desktop'
-}
-
-export enum Orientation
-{
-    Portrait = 'Portrait',
-    Landscape = 'Landscape'
-}
-
 @Injectable({
     providedIn: 'root'
 })
 export class DeviceTypeService
 {
-    public deviceTypeSubject: BehaviorSubject<DeviceTypes> = new BehaviorSubject<DeviceTypes>(DeviceTypes.Desktop);
-    public orientationSubject: BehaviorSubject<Orientation> = new BehaviorSubject<Orientation>(Orientation.Landscape);
-    public width = 0;
-    public height = 0;
+    // tslint:disable-next-line:variable-name
+    private _deviceTypeSubject: BehaviorSubject<DeviceTypes> = new BehaviorSubject<DeviceTypes>(DeviceTypes.Desktop);
+    get deviceTypeSubject(): BehaviorSubject<DeviceTypes>
+    {
+        return this._deviceTypeSubject;
+    }
+
+    // tslint:disable-next-line:variable-name
+    private _orientationSubject: BehaviorSubject<Orientation> = new BehaviorSubject<Orientation>(Orientation.Landscape);
+    get orientationSubject(): BehaviorSubject<Orientation>
+    {
+        return this._orientationSubject;
+    }
+
+    // tslint:disable-next-line:variable-name
+    private _width = 0;
+    get width(): number
+    {
+        return this._width;
+    }
+
+    // tslint:disable-next-line:variable-name
+    private _height = 0;
+    get height(): number
+    {
+        return this._height;
+    }
+
     get isHeightXSmall(): boolean
     {
-        return this.height <= 400;
+        return this.height <= 450;
     }
 
     get deviceType(): DeviceTypes
@@ -58,8 +75,8 @@ export class DeviceTypeService
 
     public calculateDeviceType(): void
     {
-        this.width = window.innerWidth;
-        this.height = window.innerHeight;
+        this._width = window.innerWidth;
+        this._height = window.innerHeight;
 
         // Device Type
         let type: DeviceTypes;
@@ -83,10 +100,10 @@ export class DeviceTypeService
         }
 
         // Orientation
-        const o = this.width > this.height ? Orientation.Landscape : Orientation.Portrait;
-        if (o !== this.orientation)
+        const ori = this.width > this.height ? Orientation.Landscape : Orientation.Portrait;
+        if (ori !== this.orientation)
         {
-            this.orientationSubject.next(o);
+            this.orientationSubject.next(ori);
             console.log('orientation: ' + this.orientation.toString());
         }
     }
@@ -103,14 +120,11 @@ onWindowResize(): void
 }
 ```
 
+### ResponsiveClassDirective
 Now we want to set classes on html elements which help us to style them according the device type. For that I have created an Angular directive, which can be used as follows:
 ```html
-<button type="button" (click)="onClick()" mat-raised-button [ngClass]="getClass()" responsiveClass="ngface-button"
-        [id]="getData().id"
->
-    <span (click)="!isEnabled() ? $event.stopPropagation() : undefined">
-        {{getData().label}}
-    </span>
+<button type="button" responsiveClass="ngface-button" [id]="getData().id">
+  {{getData().label}}
 </button>
 ```
 And the directive looks like this:
@@ -119,10 +133,10 @@ And the directive looks like this:
     selector: '[responsiveClass]',
     standalone: true
 })
-export class ResponsiveClassDirective
+export class ResponsiveClassDirective implements OnChanges
 {
     // tslint:disable-next-line:variable-name
-    protected _elementClass: string[] = [];
+    protected _elementClass = '';
 
     @Input()
     responsiveClass!: string;
@@ -130,16 +144,21 @@ export class ResponsiveClassDirective
     @HostBinding('class')
     get elementClass(): string
     {
-        return this.getDeviceDependentClass(this.responsiveClass);
+        return this.getDeviceDependentClass(this._elementClass);
     }
 
     set elementClass(val: string)
     {
-        this._elementClass = val.split(' ');
+        this._elementClass = val;
     }
 
     constructor(public deviceTypeService: DeviceTypeService)
     {
+    }
+
+    ngOnChanges(changes: SimpleChanges): void
+    {
+        this._elementClass = this.responsiveClass;
     }
 
     private getDeviceDependentClass(input: string): string
@@ -167,14 +186,14 @@ export class ResponsiveClassDirective
 }
 ```
 
-As a result, the `button` element gets the classes `ngface-button`, `desktop` and `portrait`.
+As a result, the `button` element gets the classes `ngface-button`, `mobile`, `phone` and `portrait`.
 ![](pictures/responsive/responsive-classes.png)
 
+### CSS
+
 Now we can define CSS styles as follows:
+
 ```css
-//----------------------------------------------------------------------------------------------------------------------
-// ngface-button
-//----------------------------------------------------------------------------------------------------------------------
 .ngface-button {
   margin-right: 20px;
   margin-bottom: 15px;

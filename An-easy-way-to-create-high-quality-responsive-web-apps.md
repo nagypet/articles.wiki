@@ -7,7 +7,7 @@ Lets see this example. Desktop view:
 Mobile view on a cellphone:
 
 <p align="center">
-  <img src="https://github.com/nagypet/articles.wiki.git/pictures/responsive/phone_800.png" />
+  <img src="pictures/responsive/phone_800.png" />
 </p>
 ![](pictures/responsive/phone_800.png)
 

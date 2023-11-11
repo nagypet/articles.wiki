@@ -1,9 +1,11 @@
 A qood quality webb app must not only render items differently than the desktop version, but also the styling must be different, e.g. buttons are bigger, the header and footer looks different, everything has to be optimized to show the content on a tiny screen.  
 
 Lets see this example. Desktop view:
+
 ![](pictures/responsive/desktop.png)
 
 Mobile view on a cellphone:
+
 ![](pictures/responsive/phone_800.png)
 
 To be honest, I do not like CSS breakpoints and the whole hassle with the media. Instead, I wanted a solution which is mainly based on typescript, and only the necessary part is written in CSS.

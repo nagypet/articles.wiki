@@ -6,6 +6,9 @@ Lets see this example. Desktop view:
 
 Mobile view on a cellphone:
 
+<p align="center">
+  <img src="https://github.com/nagypet/articles.wiki.git/pictures/responsive/phone_800.png" />
+</p>
 ![](pictures/responsive/phone_800.png)
 
 To be honest, I do not like CSS breakpoints and the whole hassle with the media. Instead, I wanted a solution which is mainly based on typescript, and only the necessary part is written in CSS.

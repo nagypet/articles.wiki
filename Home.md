@@ -13,6 +13,8 @@ Welcome to my tech articles!
 1. [How to publish a Java library to a maven repo using gradle](https://github.com/nagypet/articles/wiki/How-to-publish-a-Java-library-to-a-maven-repo-using-gradle)
 1. [Java enum with some auxiliary data](https://github.com/nagypet/articles/wiki/Java-enum-with-some-auxiliary-data)
 1. [How to use your docker containers and images with another Windows user](https://github.com/nagypet/articles/wiki/How-to-use-your-docker-containers-and-images-with-another-Windows-user)
+
+# Angular
 1. [How I have created my website in four days](https://github.com/nagypet/articles/wiki/How-I-have-created-my-production-website-in-four-days)
 1. [A good quality autocomplete component in Angular](https://github.com/nagypet/articles/wiki/A-good-quality-autocomplete-component-in-Angular)
 1. [An easy way to create high quality responsive web apps](https://github.com/nagypet/articles/wiki/An-easy-way-to-create-high-quality-responsive-web-apps)

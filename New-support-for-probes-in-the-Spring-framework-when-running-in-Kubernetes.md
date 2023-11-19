@@ -27,7 +27,7 @@ startupProbe:
   periodSeconds: 10
 ```
 
-But there is a solution: we can use the built-in support from the spring framework. We only have to put these lines into the application.yaml:
+But there is a solution: we can use the built-in support from the Spring framework. We only have to put these lines into the application.yaml:
 ```yaml
 management:
   endpoints:
@@ -91,7 +91,7 @@ public class AvailabilityListener
 2023-11-19 07:06:01.240 INFO  --- [11004:main      ] AvailabilityListener            23 : Readiness state changed to ACCEPTING_TRAFFIC
 ```
 
-As it seems, the readiness state goes to UP only after Tomcat has been started, and the microservice is in fact ready to accept traffic.
+As it seems, the readiness state goes to `UP` only after Tomcat has been started, and the microservice is in fact ready to accept traffic.
 
 Also at shutdown this just works perfectly:
 ```

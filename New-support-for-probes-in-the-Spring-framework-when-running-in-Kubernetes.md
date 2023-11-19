@@ -100,4 +100,4 @@ Disconnected from the target VM, address: '127.0.0.1:55653', transport: 'socket'
 2023-11-19 07:11:45.334 INFO  --- [11004:t-shutdown] GracefulShutdown                78 : Graceful shutdown complete
 ```
 
-Author: [Peter Nagy](https://perit.hu)
+The author: [Peter Nagy](https://perit.hu)

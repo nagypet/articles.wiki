@@ -1,4 +1,3 @@
-# Enabling probes
 If you keep sending requests to a microservice while it is being deployed, you will receive some failed responses. The reason is, the `readinessProbe` goes to `UP` to soon, as the microservice is not yet ready to receive requests. Normally we use in the Kubernetes config, something like this:
 
 ```yaml

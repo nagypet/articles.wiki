@@ -85,7 +85,6 @@ public class AvailabilityListener
 2023-11-19 07:05:55.046 DEBUG --- [11004:main      ] Main                            52 : Running with Spring Boot v3.1.1, Spring v6.0.10
 2023-11-19 07:05:55.047 INFO  --- [11004:main      ] Main                           640 : The following 1 profile is active: "local"
 2023-11-19 07:05:56.827 INFO  --- [11004:main      ] TomcatWebServer                108 : Tomcat initialized with port(s): 8406 (http)
-2023-11-19 07:05:57.034 INFO  --- [11004:main      ] ectionAddressAutoConfiguration  15 : Registering client address filter
 2023-11-19 07:06:01.107 INFO  --- [11004:main      ] TomcatWebServer                220 : Tomcat started on port(s): 8406 (http) with context path ''
 2023-11-19 07:06:01.231 INFO  --- [11004:main      ] Main                            57 : Started Main in 6.744 seconds (process running for 7.795)
 2023-11-19 07:06:01.239 INFO  --- [11004:main      ] AvailabilityListener            17 : Liveness state changed to CORRECT

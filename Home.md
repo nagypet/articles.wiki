@@ -14,6 +14,7 @@ Welcome to my tech articles!
 1. [Java enum with some auxiliary data](https://github.com/nagypet/articles/wiki/Java-enum-with-some-auxiliary-data)
 1. [How to use your docker containers and images with another Windows user](https://github.com/nagypet/articles/wiki/How-to-use-your-docker-containers-and-images-with-another-Windows-user)
 1. [New support for probes in the Spring framework when running in Kubernetes](https://github.com/nagypet/articles/wiki/New-support-for-probes-in-the-Spring-framework-when-running-in-Kubernetes) - 2023-11-19
+1. [How to make a super robust json time converter](https://github.com/nagypet/articles/wiki/How-to-make-a-super-robust-json-time-converter)
 
 # Angular
 1. [How I have created my website in four days](https://github.com/nagypet/articles/wiki/How-I-have-created-my-production-website-in-four-days)

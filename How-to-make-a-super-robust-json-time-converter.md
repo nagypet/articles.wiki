@@ -73,10 +73,10 @@ The results:
 |                              | ZonedDateTime  | FAILED                       | FAILED                                         |
 |                              |                |                              |                                                |
 | 2023-11-26T09:53:10.123      | LocalDateTime  | 2023-11-26T09:53:10.123      | 2023-11-26T09:53:10.123                        |
-|                              | OffsetDateTime | FAILED                       | FAILED ???                                     |
+|                              | OffsetDateTime | FAILED                       | FAILED                                         |
 |                              | LocalDate      | 2023-11-26                   | 2023-11-26                                     |
 |                              | Date           | 2023-11-26T10:53:10.123+0100 | 2023-11-26T10:53:10.123+0100                   |
-|                              | ZonedDateTime  | 2023-11-26T10:53:10.123+0100 | 2023-11-26T10:53:10.123+0100                   |
+|                              | ZonedDateTime  | FAILED                       | FAILED                                         |
 |                              |                |                              |                                                |
 | 2023-11-26T09:53:10.123+0200 | LocalDateTime  | FAILED                       | 2023-11-26T08:53:10.123                        |
 |                              | OffsetDateTime | 2023-11-26T07:53:10.123Z     | 2023-11-26T08:53:10.123+01:00                  |

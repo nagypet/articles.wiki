@@ -45,120 +45,50 @@ void testDeserialization() throws JsonProcessingException
 ```
 
 The results:
-```
-================================================================================================================
-JavaTimeModul deserialization:      2023-11-26 09:53 to LOCAL_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53 to LOCAL_DATE_TIME => 2023-11-26T09:53
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53 to OFFSET_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53 to OFFSET_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53 to LOCAL_DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53 to LOCAL_DATE => 2023-11-26
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53 to DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53 to DATE => 2023-11-26T10:53:00.000+0100
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53 to ZONED_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53 to ZONED_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-================================================================================================================
-JavaTimeModul deserialization:      2023-11-26 09:53:10.123 to LOCAL_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53:10.123 to LOCAL_DATE_TIME => 2023-11-26T09:53:10.123
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53:10.123 to OFFSET_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53:10.123 to OFFSET_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53:10.123 to LOCAL_DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53:10.123 to LOCAL_DATE => 2023-11-26
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53:10.123 to DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53:10.123 to DATE => 2023-11-26T10:53:10.123+0100
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 09:53:10.123 to ZONED_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 09:53:10.123 to ZONED_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-================================================================================================================
-JavaTimeModul deserialization:      2023-11-26 23:53:10.123-0200 to LOCAL_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 23:53:10.123-0200 to LOCAL_DATE_TIME => 2023-11-27T02:53:10.123
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 23:53:10.123-0200 to OFFSET_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 23:53:10.123-0200 to OFFSET_DATE_TIME => 2023-11-27T02:53:10.123+01:00
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 23:53:10.123-0200 to LOCAL_DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 23:53:10.123-0200 to LOCAL_DATE => 2023-11-27
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 23:53:10.123-0200 to DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 23:53:10.123-0200 to DATE => 2023-11-27T02:53:10.123+0100
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26 23:53:10.123-0200 to ZONED_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26 23:53:10.123-0200 to ZONED_DATE_TIME => 2023-11-27T02:53:10.123+01:00[Europe/Budapest]
-----------------------------------------------------------------------------------------------------------------
-================================================================================================================
-JavaTimeModul deserialization:      2023-11-26T09:53 to LOCAL_DATE_TIME => 2023-11-26T09:53
-SpvitaminTimeModul deserialization: 2023-11-26T09:53 to LOCAL_DATE_TIME => 2023-11-26T09:53
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53 to OFFSET_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53 to OFFSET_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53 to LOCAL_DATE => 2023-11-26
-SpvitaminTimeModul deserialization: 2023-11-26T09:53 to LOCAL_DATE => 2023-11-26
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53 to DATE => 2023-11-26T10:53:00.000+0100
-SpvitaminTimeModul deserialization: 2023-11-26T09:53 to DATE => 2023-11-26T10:53:00.000+0100
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53 to ZONED_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53 to ZONED_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-================================================================================================================
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123 to LOCAL_DATE_TIME => 2023-11-26T09:53:10.123
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123 to LOCAL_DATE_TIME => 2023-11-26T09:53:10.123
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123 to OFFSET_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123 to OFFSET_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123 to LOCAL_DATE => 2023-11-26
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123 to LOCAL_DATE => 2023-11-26
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123 to DATE => 2023-11-26T10:53:10.123+0100
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123 to DATE => 2023-11-26T10:53:10.123+0100
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123 to ZONED_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123 to ZONED_DATE_TIME => FAILED!
-----------------------------------------------------------------------------------------------------------------
-================================================================================================================
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0200 to LOCAL_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0200 to LOCAL_DATE_TIME => 2023-11-26T08:53:10.123
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0200 to OFFSET_DATE_TIME => 2023-11-26T07:53:10.123Z
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0200 to OFFSET_DATE_TIME => 2023-11-26T08:53:10.123+01:00
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0200 to LOCAL_DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0200 to LOCAL_DATE => 2023-11-26
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0200 to DATE => 2023-11-26T08:53:10.123+0100
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0200 to DATE => 2023-11-26T08:53:10.123+0100
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0200 to ZONED_DATE_TIME => 2023-11-26T07:53:10.123Z
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0200 to ZONED_DATE_TIME => 2023-11-26T08:53:10.123+01:00[Europe/Budapest]
-----------------------------------------------------------------------------------------------------------------
-================================================================================================================
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0400 to LOCAL_DATE_TIME => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0400 to LOCAL_DATE_TIME => 2023-11-26T06:53:10.123
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0400 to OFFSET_DATE_TIME => 2023-11-26T05:53:10.123Z
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0400 to OFFSET_DATE_TIME => 2023-11-26T06:53:10.123+01:00
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0400 to LOCAL_DATE => FAILED!
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0400 to LOCAL_DATE => 2023-11-26
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0400 to DATE => 2023-11-26T06:53:10.123+0100
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0400 to DATE => 2023-11-26T06:53:10.123+0100
-----------------------------------------------------------------------------------------------------------------
-JavaTimeModul deserialization:      2023-11-26T09:53:10.123+0400 to ZONED_DATE_TIME => 2023-11-26T05:53:10.123Z
-SpvitaminTimeModul deserialization: 2023-11-26T09:53:10.123+0400 to ZONED_DATE_TIME => 2023-11-26T06:53:10.123+01:00[Europe/Budapest]
-----------------------------------------------------------------------------------------------------------------
-```
+
+| Input                        | Target type    | JavaTimeModul                | SpvitaminTimeModul                             |
+|------------------------------|----------------|------------------------------|------------------------------------------------|
+| 2023-11-26 09:53             | LocalDateTime  | FAILED                       | 2023-11-26T09:53                               |
+|                              | OffsetDateTime | FAILED                       | FAILED                                         |
+|                              | LocalDate      | FAILED                       | 2023-11-26                                     |
+|                              | Date           | FAILED                       | 2023-11-26T10:53:00.000+0100                   |
+|                              | ZonedDateTime  | FAILED                       | FAILED                                         |
+|                              |                |                              |                                                |
+| 2023-11-26 09:53:10.123      | LocalDateTime  | FAILED                       | 2023-11-26T09:53:10.123                        |
+|                              | OffsetDateTime | FAILED                       | FAILED                                         |
+|                              | LocalDate      | FAILED                       | 2023-11-26                                     |
+|                              | Date           | FAILED                       | 2023-11-26T10:53:10.123+0100                   |
+|                              | ZonedDateTime  | FAILED                       | FAILED                                         |
+|                              |                |                              |                                                |
+| 2023-11-26 23:53:10.123-0200 | LocalDateTime  | FAILED                       | 2023-11-27T02:53:10.123                        |
+|                              | OffsetDateTime | FAILED                       | 2023-11-27T02:53:10.123+01:00                  |
+|                              | LocalDate      | FAILED                       | 2023-11-27                                     |
+|                              | Date           | FAILED                       | 2023-11-27T02:53:10.123+0100                   |
+|                              | ZonedDateTime  | FAILED                       | 2023-11-27T02:53:10.123+01:00[Europe/Budapest] |
+|                              |                |                              |                                                |
+| 2023-11-26T09:53             | LocalDateTime  | 2023-11-26T09:53             | 2023-11-26T09:53                               |
+|                              | OffsetDateTime | FAILED                       | FAILED                                         |
+|                              | LocalDate      | 2023-11-26                   | 2023-11-26                                     |
+|                              | Date           | 2023-11-26T10:53:00.000+0100 | 2023-11-26T10:53:00.000+0100                   |
+|                              | ZonedDateTime  | FAILED                       | FAILED                                         |
+|                              |                |                              |                                                |
+| 2023-11-26T09:53:10.123      | LocalDateTime  | 2023-11-26T09:53:10.123      | 2023-11-26T09:53:10.123                        |
+|                              | OffsetDateTime | FAILED                       | FAILED ???                                     |
+|                              | LocalDate      | 2023-11-26                   | 2023-11-26                                     |
+|                              | Date           | 2023-11-26T10:53:10.123+0100 | 2023-11-26T10:53:10.123+0100                   |
+|                              | ZonedDateTime  | 2023-11-26T10:53:10.123+0100 | 2023-11-26T10:53:10.123+0100                   |
+|                              |                |                              |                                                |
+| 2023-11-26T09:53:10.123+0200 | LocalDateTime  | FAILED                       | 2023-11-26T08:53:10.123                        |
+|                              | OffsetDateTime | 2023-11-26T07:53:10.123Z     | 2023-11-26T08:53:10.123+01:00                  |
+|                              | LocalDate      | FAILED                       | 2023-11-26                                     |
+|                              | Date           | 2023-11-26T08:53:10.123+0100 | 2023-11-26T08:53:10.123+0100                   |
+|                              | ZonedDateTime  | 2023-11-26T07:53:10.123Z     | 2023-11-26T08:53:10.123+01:00[Europe/Budapest] |
+|                              |                |                              |                                                |
+| 2023-11-26T09:53:10.123+0400 | LocalDateTime  | FAILED                       | 2023-11-26T06:53:10.123                        |
+|                              | OffsetDateTime | 2023-11-26T05:53:10.123Z     | 2023-11-26T06:53:10.123+01:00                  |
+|                              | LocalDate      | FAILED                       | 2023-11-26                                     |
+|                              | Date           | 2023-11-26T06:53:10.123+0100 | 2023-11-26T06:53:10.123+0100                   |
+|                              | ZonedDateTime  | 2023-11-26T05:53:10.123Z     | 2023-11-26T06:53:10.123+01:00[Europe/Budapest] |
 
 As we can see the `spvitamin-json-time` module converts a lot more formats and in some cases the result is better.
 

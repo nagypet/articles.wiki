@@ -26,4 +26,4 @@ Welcome to my tech articles!
 1. [Converting from camel case to snake case](https://github.com/nagypet/articles/wiki/Converting-from-camel-case-to-snake-case)
 
 # Social
-1. [How agile really works](https://github.com/nagypet/articles/wiki/How-agile-really-works-%E2%80%90-an-insider-review)
+1. [How agile really works](https://github.com/nagypet/articles/wiki/How-agile-really-works-%E2%80%90-an-insider-review) - 2024-07-22

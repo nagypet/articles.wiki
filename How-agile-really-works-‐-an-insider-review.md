@@ -4,6 +4,8 @@ A módszertannak az az egyik lényege, különösen nyugaton, hogy a csapatot á
 
 Ez aztán **fel sem tűnik senkinek**, mert a fejlesztők szolidárisak egymáshoz, onnan nem jön ki információ. A PO/SM pedig nem rendelkeznek olyan tudással, amellyel meg tudnák ítélni az egyes csapattagok teljesítményét. A cégek csak azt látják, hogy lassan készülnek el a fejlesztések és baromi sokba kerülnek.
 
-A csapattagok szemszögéből nézve azt kell megállapítanunk, hogy azoknak jó - talán - ez a módszer, akik elvannak egyedül. Tudom, hogy ez egy paradoxonnak tűnik, hiszen a csapat mindenhatóságát hírdeti a módszer, azonban míg egy hierarchikus szervezetben az ember rendszeres interakcióban van a főnökével, akitől visszajelzéseket kap a munkájáról. Na itt ez nincs. A kutya meg nem dícsér senkit, igaz, le sem tolnak. Szóval **aki megtanulta saját magát motiválni, azok akár jól is érezhetik magulat**.
+A csapattagok szemszögéből nézve azt kell megállapítanunk, hogy azoknak jó - talán - ez a módszer, akik elvannak egyedül. Tudom, hogy ez egy paradoxonnak tűnik, hiszen a csapat mindenhatóságát hírdeti a módszer, azonban míg egy hierarchikus szervezetben az ember rendszeres interakcióban van a főnökével, akitől visszajelzéseket kap a munkájáról, addig itt ez nincs. A kutya meg nem dícsér senkit, igaz, le sem tolnak. Szóval **aki megtanulta saját magát motiválni, azok akár jól is érezhetik magulat**. Akik vágynak a rendszeres vállveregésre, azoknak ez nem fog tetszeni hosszabb távon.
+
+A döntéshozatal egy igazi rémálom. Óhatatlan, hogy bizonyos folyamatok vagy sohasem működtek, vagy a csapattagok már elfelejtették, hogyan kellene csinálni. A retró egy ideális alkalom lenne ezeknek a problémáknak a megbeszéléséhez. Sajnos ez nem mindig járható út. Ugy
 
 Emiatt a nagy szoftverrendszerek eróziója fog megindulni minden téren. Ideértve a vasúti irányítórendszereket, a banki alkalmazásokat, szórakoztató elektrónikát, mindent.

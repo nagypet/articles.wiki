@@ -1,4 +1,4 @@
-Last week I published a short article on the Java reflection. Today I would like to share a small Utility class which can convert a Java POJO into a structured container. This article will include examples of **recursion**, the **composite** and the **visitor patterns**. 
+Last week I published a short article on the Java [reflection](https://github.com/nagypet/articles/wiki/How-to-get-the-most-out-of-reflection-in-Java). Today I would like to share a small Utility class which can convert a Java POJO into a structured container. This article will include examples of **recursion**, the **composite** and the **visitor patterns**. 
 
 Why is this good at all? 
 

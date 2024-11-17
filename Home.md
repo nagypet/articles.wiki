@@ -16,6 +16,7 @@ Welcome to my tech articles!
 1. [New support for probes in the Spring framework when running in Kubernetes](https://github.com/nagypet/articles/wiki/New-support-for-probes-in-the-Spring-framework-when-running-in-Kubernetes) - 2023-11-19
 1. [How to make a super robust json time converter](https://github.com/nagypet/articles/wiki/How-to-make-a-super-robust-json-time-converter) - 2023-11-26
 1. [How to get the most out of reflection in Java](https://github.com/nagypet/articles/wiki/How-to-get-the-most-out-of-reflection-in-Java) - 2024-11-09
+1. [Converting Java objects into structured containers](https://github.com/nagypet/articles/wiki/Converting-Java-objects-into-structured-containers.md) - 2024-11-17
 
 # Angular
 1. [How I have created my website in four days](https://github.com/nagypet/articles/wiki/How-I-have-created-my-production-website-in-four-days)

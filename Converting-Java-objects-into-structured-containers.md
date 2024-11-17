@@ -5,7 +5,7 @@ Why is this good at all?
 For example, we would like to create a general-purpose input parameter logging class that could be used like this:
 
 ```java
-@LoggedRestMethod(eventId = Constants.CREATE_DOCUMENT, subsystem = Constants.SUBSYSTEM_NAME)
+@LoggedRestMethod(eventId = 1, subsystem = "my-service")
 public ResponseURI createDocument(CreateDocumentParam request, String username, String password, String processID)
 {
 	...

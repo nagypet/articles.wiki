@@ -214,6 +214,6 @@ class ReflectionUtilsTest
 }
 ```
 
-With that we can easily build another utility for the smart logging of input parameters which are passed to a REST or SOAP endpoint. I will describe this in the next article.
+With that we can easily build another utility for the smart logging of input parameters which are passed to a REST or SOAP endpoint. I will describe this in the [next article](https://github.com/nagypet/articles/wiki/Converting-Java-objects-into-structured-containers).
 
-The above classes are available [here](https://github.com/nagypet/spvitamin/tree/3.3.3-1/spvitamin-core/src/main/java/hu/perit/spvitamin/core/reflection). Please note that the currently newest branch is the 3.3.3-1 which will be merged later into the master.
+The above classes are available [here](https://github.com/nagypet/spvitamin/tree/master/spvitamin-core/src/main/java/hu/perit/spvitamin/core/reflection).

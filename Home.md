@@ -17,6 +17,8 @@ Welcome to my tech articles!
 1. [How to make a super robust json time converter](https://github.com/nagypet/articles/wiki/How-to-make-a-super-robust-json-time-converter) - 2023-11-26
 1. [How to get the most out of reflection in Java](https://github.com/nagypet/articles/wiki/How-to-get-the-most-out-of-reflection-in-Java) - 2024-11-09
 1. [Converting Java objects into structured containers](https://github.com/nagypet/articles/wiki/Converting-Java-objects-into-structured-containers) - 2024-11-17
+1. Coming soon: The golden rules of database implementation with JPA
+1. Coming soon: Why do we need to throw specific exceptions instead of Exception or RuntimeException
 
 # Angular
 1. [How I have created my website in four days](https://github.com/nagypet/articles/wiki/How-I-have-created-my-production-website-in-four-days)

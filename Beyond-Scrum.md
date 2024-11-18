@@ -1,0 +1,5 @@
+Recently I am reading more and more articles why SCRUM is not the right metodology. Even I have gained bad experiences, and I am fully convinced now, that this cannot go any further like this. We, the experienced programmer need something different. 
+
+Of course SCRUM have been adopted by many organizastions over the past years, even I have introduced this at iData Kft, where I have worked as the Head of Development. In my opinion SCRUM is only a good tool, if
+- the organisation can hire only handicapped people, and nobody has real deep knowledge about software technology
+- the organization does not have a capable management who is able to manage a software project, let's say a carpenter team wants to make a web page for themself, and they have only their nefiews who are just began a píthon course.

@@ -18,7 +18,7 @@ Welcome to my tech articles!
 1. [How to get the most out of reflection in Java](https://github.com/nagypet/articles/wiki/How-to-get-the-most-out-of-reflection-in-Java) - 2024-11-09
 1. [Converting Java objects into structured containers](https://github.com/nagypet/articles/wiki/Converting-Java-objects-into-structured-containers) - 2024-11-17
 1. [The golden rules of database implementation with JPA](https://github.com/nagypet/wstemplate/wiki/Persistence) 2025-02-22
-1. [Internal HTTPS Certificates with a Custom Root CA](https://github.com/nagypet/articles/wiki/Internal-HTTPS-certificates-with-a-Custom-Root-CA.md) - 2025-08-19
+1. [Internal HTTPS Certificates with a Custom Root CA](https://github.com/nagypet/articles/wiki/Internal-HTTPS-Certificates-with-Custom-Root-CA) - 2025-08-19
 1. Coming soon: Why do we need to throw specific exceptions instead of Exception or RuntimeException
 
 # Angular

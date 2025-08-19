@@ -1,3 +1,11 @@
+<!-- TOC -->
+  * [Create a Root CA](#create-a-root-ca)
+  * [Issue Server Certificates](#issue-server-certificates)
+    * [Signing the CSR with own CA](#signing-the-csr-with-own-ca)
+  * [Certificate Chain](#certificate-chain)
+  * [Distribution of the Root CA](#distribution-of-the-root-ca)
+<!-- TOC -->
+
 In many cases, within a company we need certificates to enable HTTPS communication for one or more internal servers.
 Public Certificate Authorities (CAs) cannot issue certificates for internal hostnames or IP addresses, so the solution is to create our own Root CA.
 
